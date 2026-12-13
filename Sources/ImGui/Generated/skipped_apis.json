@@ -1,0 +1,924 @@
+{
+  "skippedAPIs" : [
+    {
+      "cFunctionName" : "ImBitArray_ClearAllBits",
+      "location" : "imgui_internal:671",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitArray_ClearBit",
+      "location" : "imgui_internal:675",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitArray_ImBitArray",
+      "location" : "imgui_internal:670",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitArray_SetAllBits",
+      "location" : "imgui_internal:672",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitArray_SetBit",
+      "location" : "imgui_internal:674",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitArray_SetBitRange",
+      "location" : "imgui_internal:676",
+      "originalSignature" : "(int,int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitArray_TestBit",
+      "location" : "imgui_internal:673",
+      "originalSignature" : "(int)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitArray_destroy",
+      "location" : "imgui_internal:670",
+      "originalSignature" : "(ImBitArray*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitVector_Clear",
+      "location" : "imgui_internal:686",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitVector_ClearBit",
+      "location" : "imgui_internal:689",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitVector_Create",
+      "location" : "imgui_internal:685",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitVector_SetBit",
+      "location" : "imgui_internal:688",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImBitVector_TestBit",
+      "location" : "imgui_internal:687",
+      "originalSignature" : "(int)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_alloc_chunk",
+      "location" : "imgui_internal:825",
+      "originalSignature" : "(size_t)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_begin",
+      "location" : "imgui_internal:826",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_chunk_size",
+      "location" : "imgui_internal:828",
+      "originalSignature" : "(const T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_clear",
+      "location" : "imgui_internal:822",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_empty",
+      "location" : "imgui_internal:823",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_end",
+      "location" : "imgui_internal:829",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_next_chunk",
+      "location" : "imgui_internal:827",
+      "originalSignature" : "(T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_offset_from_ptr",
+      "location" : "imgui_internal:830",
+      "originalSignature" : "(const T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_ptr_from_offset",
+      "location" : "imgui_internal:831",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_size",
+      "location" : "imgui_internal:824",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImChunkStream_swap",
+      "location" : "imgui_internal:832",
+      "originalSignature" : "(ImChunkStream_T *)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImGuiFreeType_DebugEditFontLoaderFlags",
+      "location" : "imgui_freetype:74",
+      "originalSignature" : "(ImGuiFreeTypeLoaderFlags*)",
+      "reasonCategory" : "freetype_internal",
+      "reasonDetails" : "Internal FreeType extension requiring unvendored ft2build.h library headers."
+    },
+    {
+      "cFunctionName" : "ImGuiFreeType_GetFontLoader",
+      "location" : "imgui_freetype:67",
+      "originalSignature" : "()",
+      "reasonCategory" : "freetype_internal",
+      "reasonDetails" : "Internal FreeType extension requiring unvendored ft2build.h library headers."
+    },
+    {
+      "cFunctionName" : "ImGuiFreeType_SetAllocatorFunctions",
+      "location" : "imgui_freetype:71",
+      "originalSignature" : "(void*(*)(size_t,void*),void(*)(void*,void*),void*)",
+      "reasonCategory" : "freetype_internal",
+      "reasonDetails" : "Internal FreeType extension requiring unvendored ft2build.h library headers."
+    },
+    {
+      "cFunctionName" : "ImGuiTextBuffer_appendfv",
+      "location" : "imgui:2943",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "ImPool_Add",
+      "location" : "imgui_internal:799",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_Clear",
+      "location" : "imgui_internal:798",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_Contains",
+      "location" : "imgui_internal:797",
+      "originalSignature" : "(const T*)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_GetAliveCount",
+      "location" : "imgui_internal:806",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_GetBufSize",
+      "location" : "imgui_internal:807",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_GetByIndex",
+      "location" : "imgui_internal:794",
+      "originalSignature" : "(ImPoolIdx)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_GetByKey",
+      "location" : "imgui_internal:793",
+      "originalSignature" : "(ImGuiID)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_GetIndex",
+      "location" : "imgui_internal:795",
+      "originalSignature" : "(const T*)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_GetMapSize",
+      "location" : "imgui_internal:808",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_GetOrAddByKey",
+      "location" : "imgui_internal:796",
+      "originalSignature" : "(ImGuiID)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_ImPool",
+      "location" : "imgui_internal:791",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_Remove_TPtr",
+      "location" : "imgui_internal:800",
+      "originalSignature" : "(ImGuiID,const T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_Remove_PoolIdx",
+      "location" : "imgui_internal:801",
+      "originalSignature" : "(ImGuiID,ImPoolIdx)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_Reserve",
+      "location" : "imgui_internal:802",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_TryGetMapData",
+      "location" : "imgui_internal:809",
+      "originalSignature" : "(ImPoolIdx)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImPool_destroy",
+      "location" : "imgui_internal:792",
+      "originalSignature" : "(ImPool*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpanAllocator_GetArenaSizeInBytes",
+      "location" : "imgui_internal:738",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpanAllocator_GetSpanPtrBegin",
+      "location" : "imgui_internal:740",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpanAllocator_GetSpanPtrEnd",
+      "location" : "imgui_internal:741",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpanAllocator_ImSpanAllocator",
+      "location" : "imgui_internal:736",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpanAllocator_Reserve",
+      "location" : "imgui_internal:737",
+      "originalSignature" : "(int,size_t,int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpanAllocator_SetArenaBasePtr",
+      "location" : "imgui_internal:739",
+      "originalSignature" : "(void*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpanAllocator_destroy",
+      "location" : "imgui_internal:736",
+      "originalSignature" : "(ImSpanAllocator*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_ImSpan_Nil",
+      "location" : "imgui_internal:702",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_ImSpan_TPtrInt",
+      "location" : "imgui_internal:703",
+      "originalSignature" : "(T*,int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_ImSpan_TPtrTPtr",
+      "location" : "imgui_internal:704",
+      "originalSignature" : "(T*,T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_begin_Nil",
+      "location" : "imgui_internal:715",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_begin__const",
+      "location" : "imgui_internal:716",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_clear",
+      "location" : "imgui_internal:708",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_destroy",
+      "location" : "imgui_internal:702",
+      "originalSignature" : "(ImSpan*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_empty",
+      "location" : "imgui_internal:709",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_end_Nil",
+      "location" : "imgui_internal:717",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_end__const",
+      "location" : "imgui_internal:718",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_index_from_ptr",
+      "location" : "imgui_internal:721",
+      "originalSignature" : "(const T*)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_set_Int",
+      "location" : "imgui_internal:706",
+      "originalSignature" : "(T*,int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_set_TPtr",
+      "location" : "imgui_internal:707",
+      "originalSignature" : "(T*,T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_size",
+      "location" : "imgui_internal:710",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImSpan_size_in_bytes",
+      "location" : "imgui_internal:711",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImStableVector_clear",
+      "location" : "imgui_internal:760",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImStableVector_push_back",
+      "location" : "imgui_internal:776",
+      "originalSignature" : "(const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImStableVector_reserve",
+      "location" : "imgui_internal:762",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImStableVector_resize",
+      "location" : "imgui_internal:761",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_ImVector_Nil",
+      "location" : "imgui:2334",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_ImVector_Vector_T_",
+      "location" : "imgui:2335",
+      "originalSignature" : "(const ImVector_T )",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector__grow_capacity",
+      "location" : "imgui:2361",
+      "originalSignature" : "(int)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_back_Nil",
+      "location" : "imgui:2357",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_back__const",
+      "location" : "imgui:2358",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_begin_Nil",
+      "location" : "imgui:2351",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_begin__const",
+      "location" : "imgui:2352",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_capacity",
+      "location" : "imgui:2347",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_clear",
+      "location" : "imgui:2339",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_clear_delete",
+      "location" : "imgui:2340",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_clear_destruct",
+      "location" : "imgui:2341",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_contains",
+      "location" : "imgui:2376",
+      "originalSignature" : "(const T)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_destroy",
+      "location" : "imgui:2337",
+      "originalSignature" : "(ImVector*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_empty",
+      "location" : "imgui:2343",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_end_Nil",
+      "location" : "imgui:2353",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_end__const",
+      "location" : "imgui:2354",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_erase_Nil",
+      "location" : "imgui:2372",
+      "originalSignature" : "(const T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_erase_TPtr",
+      "location" : "imgui:2373",
+      "originalSignature" : "(const T*,const T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_erase_unsorted",
+      "location" : "imgui:2374",
+      "originalSignature" : "(const T*)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_find_Nil",
+      "location" : "imgui:2377",
+      "originalSignature" : "(const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_find__const",
+      "location" : "imgui:2378",
+      "originalSignature" : "(const T)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_find_erase",
+      "location" : "imgui:2380",
+      "originalSignature" : "(const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_find_erase_unsorted",
+      "location" : "imgui:2381",
+      "originalSignature" : "(const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_find_index",
+      "location" : "imgui:2379",
+      "originalSignature" : "(const T)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_front_Nil",
+      "location" : "imgui:2355",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_front__const",
+      "location" : "imgui:2356",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_index_from_ptr",
+      "location" : "imgui:2382",
+      "originalSignature" : "(const T*)const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_insert",
+      "location" : "imgui:2375",
+      "originalSignature" : "(const T*,const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_max_size",
+      "location" : "imgui:2346",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_pop_back",
+      "location" : "imgui:2370",
+      "originalSignature" : "()",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_push_back",
+      "location" : "imgui:2369",
+      "originalSignature" : "(const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_push_front",
+      "location" : "imgui:2371",
+      "originalSignature" : "(const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_reserve",
+      "location" : "imgui:2365",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_reserve_discard",
+      "location" : "imgui:2366",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_resize_Nil",
+      "location" : "imgui:2362",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_resize_T",
+      "location" : "imgui:2363",
+      "originalSignature" : "(int,const T)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_shrink",
+      "location" : "imgui:2364",
+      "originalSignature" : "(int)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_size",
+      "location" : "imgui:2344",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_size_in_bytes",
+      "location" : "imgui:2345",
+      "originalSignature" : "()const",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "ImVector_swap",
+      "location" : "imgui:2359",
+      "originalSignature" : "(ImVector_T *)",
+      "reasonCategory" : "cpp_template",
+      "reasonDetails" : "Internal C++ template container helper without C-linkage entrypoint in cimgui.h."
+    },
+    {
+      "cFunctionName" : "igBulletTextV",
+      "location" : "imgui:637",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igDebugLogV",
+      "location" : "imgui:1187",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igImFormatString",
+      "location" : "imgui_internal:427",
+      "originalSignature" : "(char*,size_t,const char*,...)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igImFormatStringToTempBuffer",
+      "location" : "imgui_internal:429",
+      "originalSignature" : "(const char**,const char**,const char*,...)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igImFormatStringToTempBufferV",
+      "location" : "imgui_internal:430",
+      "originalSignature" : "(const char**,const char**,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igImFormatStringV",
+      "location" : "imgui_internal:428",
+      "originalSignature" : "(char*,size_t,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igImQsort",
+      "location" : "imgui_internal:391",
+      "originalSignature" : "(void*,size_t,size_t,int(*)(void const*,void const*))",
+      "reasonCategory" : "function_pointer",
+      "reasonDetails" : "C function pointer callback parameter without C-compatible wrapper overload."
+    },
+    {
+      "cFunctionName" : "igLabelTextV",
+      "location" : "imgui:635",
+      "originalSignature" : "(const char*,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igLogTextV",
+      "location" : "imgui:1007",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igSetItemTooltipV",
+      "location" : "imgui:844",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igSetTooltipV",
+      "location" : "imgui:836",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTextAlignedV",
+      "location" : "imgui_internal:4039",
+      "originalSignature" : "(float,float,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTextColoredV",
+      "location" : "imgui:629",
+      "originalSignature" : "(const ImVec4,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTextDisabledV",
+      "location" : "imgui:631",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTextV",
+      "location" : "imgui:627",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTextWrappedV",
+      "location" : "imgui:633",
+      "originalSignature" : "(const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTreeNodeExV_Str",
+      "location" : "imgui:759",
+      "originalSignature" : "(const char*,ImGuiTreeNodeFlags,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTreeNodeExV_Ptr",
+      "location" : "imgui:760",
+      "originalSignature" : "(const void*,ImGuiTreeNodeFlags,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTreeNodeV_Str",
+      "location" : "imgui:754",
+      "originalSignature" : "(const char*,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    },
+    {
+      "cFunctionName" : "igTreeNodeV_Ptr",
+      "location" : "imgui:755",
+      "originalSignature" : "(const void*,const char*,va_list)",
+      "reasonCategory" : "varargs",
+      "reasonDetails" : "Internal C va_list or raw C formatting function."
+    }
+  ],
+  "skippedByCategory" : {
+    "cpp_template" : 106,
+    "freetype_internal" : 3,
+    "function_pointer" : 1,
+    "varargs" : 20
+  },
+  "timestamp" : "2026-08-12T14:56:54Z",
+  "totalDefinitions" : 1690,
+  "totalSkipped" : 130,
+  "totalWrapped" : 1560
+}

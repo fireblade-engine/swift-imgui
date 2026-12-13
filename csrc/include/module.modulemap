@@ -1,0 +1,4 @@
+module CImGui [system] {
+    header "cimgui.h"
+    export *
+}
