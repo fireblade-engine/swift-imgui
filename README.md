@@ -10,4 +10,4 @@ Depend on a release: `main` cannot be built as a package, because its prebuilt a
 
 Built to the fireblade-engine dependency repo blueprint; how to update, release and build it locally: [shared-actions/docs/dependency-repos.md](https://github.com/fireblade-engine/shared-actions/blob/main/docs/dependency-repos.md).
 
-`Sources/ImGui/Generated` is the Swift API generated from cimgui's headers. Until the generator works again (fireblade-engine/fireblade#588) it is committed as generated for the pinned cimgui version; an upstream update must regenerate it before release.
+`Sources/ImGui/Generated` is the Swift API generated from cimgui's definitions by `Tools/ImGuiGenerator`, committed for the pinned cimgui version. After changing the pin, run `bash Scripts/generate-swift-api.sh` and commit the result; the Apple build fails while the committed API differs from a fresh generation (`--check`).
