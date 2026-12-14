@@ -5,6 +5,10 @@ import PackageDescription
 let binaries: [Target] = []
 // END BINARIES
 
+// BEGIN PLATFORMS (written by the shared-actions manifest writer from its platforms.json; empty on main)
+let platforms: [SupportedPlatform] = []
+// END PLATFORMS
+
 // Dear ImGui is C++; the Swift product is dynamic so the editor and ImGuizmo share one ImGui state.
 let cxxRuntime: [LinkerSetting] = [
     .linkedLibrary("c++", .when(platforms: [.macOS, .iOS, .tvOS, .visionOS])),
@@ -13,7 +17,7 @@ let cxxRuntime: [LinkerSetting] = [
 
 let package = Package(
     name: "swift-imgui",
-    platforms: [.macOS(.v15), .iOS(.v18), .tvOS(.v26), .visionOS(.v26)],
+    platforms: platforms,
     products: [.library(name: "ImGui", type: .dynamic, targets: ["ImGui"])],
     targets: binaries + [
         .target(
