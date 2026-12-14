@@ -849,7 +849,7 @@
     },
     {
       "cFunctionName" : "igTextAlignedV",
-      "location" : "imgui_internal:4039",
+      "location" : "imgui_internal:4038",
       "originalSignature" : "(float,float,const char*,va_list)",
       "reasonCategory" : "varargs",
       "reasonDetails" : "Internal C va_list or raw C formatting function."
@@ -917,7 +917,7 @@
     "function_pointer" : 1,
     "varargs" : 20
   },
-  "timestamp" : "2026-08-12T14:56:54Z",
+  "timestamp" : "2026-12-14T20:47:24Z",
   "totalDefinitions" : 1690,
   "totalSkipped" : 130,
   "totalWrapped" : 1560
