@@ -17,7 +17,7 @@ let cxxRuntime: [LinkerSetting] = [
 
 let package = Package(
     name: "swift-imgui",
-    platforms: platforms,
+    platforms: platforms.isEmpty ? nil : platforms, // SwiftPM rejects an empty list
     products: [.library(name: "ImGui", type: .dynamic, targets: ["ImGui"])],
     targets: binaries + [
         .target(
