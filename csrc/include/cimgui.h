@@ -18,7 +18,6 @@ extern "C" {
 CIMGUI_API void ImFontAtlas_GetTexDataAsRGBA32(ImFontAtlas* self, unsigned char** out_pixels, int* out_width, int* out_height, int* out_bytes_per_pixel);
 CIMGUI_API void ImFontAtlas_SetTexID(ImFontAtlas* self, ImTextureID id);
 CIMGUI_API void ImGui_LabelTextUnformatted(const char* label, const char* text);
-CIMGUI_API void ImGuiTextBuffer_appendf0(ImGuiTextBuffer* self, const char* str);
 
 #ifdef __cplusplus
 }

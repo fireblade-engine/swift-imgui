@@ -20,10 +20,4 @@ void ImGui_LabelTextUnformatted(const char* label, const char* text) {
     if (!text) text = "";
     ImGui::LabelText(label, "%s", text);
 }
-
-void ImGuiTextBuffer_appendf0(ImGuiTextBuffer* self, const char* str) {
-    if (self && str) {
-        self->appendf("%s", str);
-    }
-}
 }

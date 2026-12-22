@@ -1,5 +1,5 @@
 {
   "repository": "https://github.com/cimgui/cimgui",
-  "tag": "1.92.9dock",
-  "versioning": "regex:^(?<major>[0-9]+)[.](?<minor>[0-9]+)([.](?<patch>[0-9]+))?[a-z]?dock$"
+  "branch": "docking_inter",
+  "revision": "cf9faa028a8965edc65a0e812da4531c5de03e42"
 }
