@@ -48,7 +48,7 @@ public struct FunctionGenerator {
         """
 
         let skipPrefixes = [
-            "ImPool_", "ImSpan_", "ImVector_", "ImChunkStream_", "ImStableVector_", "ImBitArray_", "ImBitVector_", "ImSpanAllocator_"
+            "ImPool_", "ImSpan_", "ImVector_", "ImChunkStream_", "ImStableVector_", "ImBitArray_", "ImBitVector_", "ImSpanAllocator_", "ImSmallStack_"
         ]
 
         var totalDefinitions = 0
@@ -138,7 +138,19 @@ public struct FunctionGenerator {
                     }
                 }
 
-                // 5. Check C Function Pointers
+                // 5. The wrapper of the variadic function already calls its zero-argument variant.
+                if funcDef.isVARG0 == true {
+                    skippedRecords.append(SkippedAPIRecord(
+                        cFunctionName: cName,
+                        originalSignature: funcDef.signature ?? funcDef.args,
+                        location: funcDef.location,
+                        reasonCategory: "varargs",
+                        reasonDetails: "Zero-argument variant, covered by the Swift wrapper of the variadic function."
+                    ))
+                    continue
+                }
+
+                // 6. Check C Function Pointers
                 if let argsT = funcDef.argsT, argsT.contains(where: { $0.type.contains("(*)") }) {
                     let (funcCode, sig) = generateCallbackFunction(funcDef)
                     if !funcCode.isEmpty && !generatedSignatures.contains(sig) {
