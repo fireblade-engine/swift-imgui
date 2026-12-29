@@ -54,6 +54,8 @@ public struct FunctionDef: Codable, Sendable {
     public let constructor: Bool?
     public let destructor: Bool?
     public let location: String?
+    /// Set on the zero-argument variants (`igText0`) that cimgui adds next to each variadic function.
+    public var isVARG0: Bool?
 }
 
 public typealias Definitions = [String: [FunctionDef]]

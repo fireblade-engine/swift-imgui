@@ -87,6 +87,22 @@ import Foundation
             location: nil
         )
 
+        let mockSmallStackFunction = FunctionDef(
+            cimguiname: "ImSmallStack__clear",
+            ov_cimguiname: "ImSmallStack__clear",
+            funcname: "clear",
+            stname: "ImSmallStack_",
+            namespace: nil,
+            ret: "void",
+            signature: "()",
+            args: "()",
+            argsT: [],
+            defaults: nil,
+            constructor: nil,
+            destructor: nil,
+            location: nil
+        )
+
         let mockVarargsFunction = FunctionDef(
             cimguiname: "igText",
             ov_cimguiname: "igText",
@@ -146,8 +162,13 @@ import Foundation
             location: "imgui:804"
         )
 
+        var mockZeroArgumentFunction = mockFunction
+        mockZeroArgumentFunction.isVARG0 = true
+
         let definitions: Definitions = [
             "igBegin": [mockFunction],
+            "igText0": [mockZeroArgumentFunction],
+            "ImSmallStack__clear": [mockSmallStackFunction],
             "ImPool_Clear": [mockSkippedFunction],
             "igText": [mockVarargsFunction],
             "igTextV": [mockVaListFunction],
@@ -164,11 +185,11 @@ import Foundation
         #expect(!output.contains("ImPool_Clear"))
         #expect(!output.contains("igTextV"))
 
-        #expect(report.totalDefinitions == 5)
+        #expect(report.totalDefinitions == 7)
         #expect(report.totalWrapped == 3)
-        #expect(report.totalSkipped == 2)
-        #expect(report.skippedByCategory["cpp_template"] == 1)
-        #expect(report.skippedByCategory["varargs"] == 1)
+        #expect(report.totalSkipped == 4)
+        #expect(report.skippedByCategory["cpp_template"] == 2)
+        #expect(report.skippedByCategory["varargs"] == 2)
 
         let encoder = JSONEncoder()
         encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
