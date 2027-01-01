@@ -6,7 +6,8 @@ import Testing
 extension ImGuiTests {
 
     /// The functions that show a text. Two are missing: `setItemTooltip` needs a mouse that rests on an item and then does what `setTooltip`
-    /// does, and `debugLog` writes only into the context, whose members do not read right from Swift.
+    /// does, and `debugLog` writes only into the context, which Swift cannot read: the headers leave
+    /// out members that the built library has, so everything after `IO` is in another place.
     enum TextFunction: CaseIterable {
         case text, textColored, textDisabled, textWrapped, textAligned, labelText, bulletText, setTooltip, logText
         case treeNode, treeNodeOfPointer, treeNodeEx, treeNodeExOfPointer
