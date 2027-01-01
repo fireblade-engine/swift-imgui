@@ -10,6 +10,17 @@ public struct FunctionGenerator {
         @_exported import CImGui
         import Foundation
 
+        /// Calls `body` with the finished text as the argument of the format "%s", so that a "%" in it is not read as a format again.
+        /// For exactly this format ImGui also takes the text as it is, without copying it into its buffer of 3 KB.
+        /// - Parameters:
+        ///   - fmt: The text, or with `args` the format.
+        private func withText<Result>(_ fmt: String, _ args: [any CVarArg], _ body: (UnsafePointer<CChar>, CVaListPointer) -> Result) -> Result {
+            let text = args.isEmpty ? fmt : String(format: fmt.replacingOccurrences(of: "%s", with: "%@"), arguments: args)
+            return text.withCString { text in
+                withVaList([text]) { body("%s", $0) }
+            }
+        }
+
         public enum ImGui {
         }
 
@@ -128,7 +139,17 @@ public struct FunctionGenerator {
                         ))
                         continue
                     } else {
-                        let (funcCode, sig) = generateVariadicFunction(funcDef)
+                        guard let vaListVariant = vaListVariant(of: funcDef, in: definitions) else {
+                            skippedRecords.append(SkippedAPIRecord(
+                                cFunctionName: cName,
+                                originalSignature: funcDef.signature ?? funcDef.args,
+                                location: funcDef.location,
+                                reasonCategory: "varargs",
+                                reasonDetails: "Variadic C function without a va_list variant, which Swift cannot call."
+                            ))
+                            continue
+                        }
+                        let (funcCode, sig) = generateVariadicFunction(funcDef, vaListVariant: vaListVariant)
                         if !funcCode.isEmpty && !generatedSignatures.contains(sig) {
                             generatedSignatures.insert(sig)
                             extensionOutputs[targetExtName, default: ""] += funcCode
@@ -498,7 +519,17 @@ public struct FunctionGenerator {
         return (cleaned, false)
     }
 
-    private static func generateVariadicFunction(_ def: FunctionDef) -> (code: String, signature: String) {
+    /// The function that takes the arguments of the variadic `def` as a `va_list`: `igTextV` for `igText`.
+    private static func vaListVariant(of def: FunctionDef, in definitions: Definitions) -> FunctionDef? {
+        // Some types come with a space in front.
+        func types(of def: FunctionDef) -> [String] {
+            (def.argsT ?? []).map { $0.type.trimmingCharacters(in: .whitespaces) }
+        }
+        let overloads = definitions[def.cimguiname + "V"] ?? definitions[def.cimguiname + "v"] ?? []
+        return overloads.first { types(of: $0) == types(of: def).dropLast() + ["va_list"] }
+    }
+
+    private static func generateVariadicFunction(_ def: FunctionDef, vaListVariant: FunctionDef) -> (code: String, signature: String) {
         let cName = (def.ov_cimguiname?.isEmpty == false) ? def.ov_cimguiname! : def.cimguiname
         let rawFuncName = def.funcname ?? cName
         let swiftName = SwiftNameFormatter.formatFunctionName(rawFuncName)
@@ -572,22 +603,15 @@ public struct FunctionGenerator {
             funcStr += "        \(copyVar)\n"
         }
 
-        funcStr += "        let normalizedFmt = fmt.replacingOccurrences(of: \"%s\", with: \"%@\")\n"
-        funcStr += "        let str = args.isEmpty ? fmt : String(format: normalizedFmt, arguments: args)\n"
-
-        let fixedCName = cName.hasSuffix("0") ? cName : (cName + "0")
-        let fullCallArgs = prefixCallArgs + ["str"]
-        let callFormatted = fullCallArgs.joined(separator: ", ")
+        let vaListName = (vaListVariant.ov_cimguiname?.isEmpty == false) ? vaListVariant.ov_cimguiname! : vaListVariant.cimguiname
+        let call = "withText(fmt, args) { \(vaListName)(\((prefixCallArgs + ["$0", "$1"]).joined(separator: ", "))) }"
 
         if retType == "Void" {
-            funcStr += "        \(fixedCName)(\(callFormatted))\n"
-        } else if retType == "String" {
-            funcStr += "        guard let result = \(fixedCName)(\(callFormatted)) else { return \"\" }\n"
-            funcStr += "        return String(cString: result)\n"
+            funcStr += "        \(call)\n"
         } else if isOptionSetReturn {
-            funcStr += "        return \(retType)(rawValue: \(fixedCName)(\(callFormatted)))\n"
+            funcStr += "        return \(retType)(rawValue: \(call))\n"
         } else {
-            funcStr += "        return \(fixedCName)(\(callFormatted))\n"
+            funcStr += "        return \(call)\n"
         }
         funcStr += "    }\n"
 

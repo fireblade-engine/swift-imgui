@@ -162,7 +162,7 @@ import Foundation
         #expect(output.contains("public static func text(_ fmt: String, _ args: CVarArg...)"))
         #expect(output.contains("public static func plotLines("))
         #expect(!output.contains("ImPool_Clear"))
-        #expect(!output.contains("igTextV"))
+        #expect(output.contains("withText(fmt, args) { igTextV($0, $1) }"))
 
         #expect(report.totalDefinitions == 5)
         #expect(report.totalWrapped == 3)
