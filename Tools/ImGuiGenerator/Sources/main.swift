@@ -32,7 +32,7 @@ func runGenerator() throws {
     print("[ImGuiGenerator] Wrote '\(enumsOutputURL.path)'")
 
     print("[ImGuiGenerator] Generating Swifty Functions & Collecting Skipped API Records...")
-    let (functionsContent, skippedReport) = FunctionGenerator.generateFunctions(from: definitions)
+    let (functionsContent, skippedReport) = try FunctionGenerator.generateFunctions(from: definitions)
     let functionsOutputURL = outputURL.appendingPathComponent("ImGui+Functions.swift")
     try functionsContent.write(to: functionsOutputURL, atomically: true, encoding: .utf8)
     print("[ImGuiGenerator] Wrote '\(functionsOutputURL.path)'")
