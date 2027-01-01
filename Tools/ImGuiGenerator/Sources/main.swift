@@ -51,6 +51,7 @@ func runGenerator() throws {
 do {
     try runGenerator()
 } catch {
-    print("[ImGuiGenerator] Error: \(error)")
+    // generate-swift-api.sh drops the standard output.
+    FileHandle.standardError.write(Data("[ImGuiGenerator] Error: \(error)\n".utf8))
     exit(EXIT_FAILURE)
 }
