@@ -6,7 +6,7 @@ import Testing
 extension ImGuiTests {
 
     /// The functions that show a text. Two are missing: `setItemTooltip` needs a mouse that rests on an item and then does what `setTooltip`
-    /// does, and what `debugLog` writes cannot be read from here.
+    /// does, and `debugLog` writes only into the context, whose members do not read right from Swift.
     enum TextFunction: CaseIterable {
         case text, textColored, textDisabled, textWrapped, textAligned, labelText, bulletText, setTooltip, logText
         case treeNode, treeNodeOfPointer, treeNodeEx, treeNodeExOfPointer
@@ -78,12 +78,14 @@ extension ImGuiTests {
         io.pointee.DeltaTime = 1.0 / 60.0
         igImFontAtlasBuildMain(io.pointee.Fonts)
         let log = FileManager.default.temporaryDirectory.appending(component: "\(UUID()).txt")
+        // As the C library takes it, on Windows without the slash before the drive.
+        let path = log.withUnsafeFileSystemRepresentation { $0.map { String(cString: $0) } }
         defer { #expect(throws: Never.self) { try FileManager.default.removeItem(at: log) } }
 
         ImGui.newFrame()
         var open = true
         ImGui.begin(name: "Texts", open: &open)
-        ImGui.logToFile(autoOpenDepth: -1, filename: log.path(percentEncoded: false))
+        ImGui.logToFile(autoOpenDepth: -1, filename: path)
         draw()
         ImGui.logFinish()
         ImGui.end()
